@@ -1,1 +1,1 @@
-"# Super Git Project" 
+"# Awesome Git Project" 
