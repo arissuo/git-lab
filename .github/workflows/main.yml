@@ -14,3 +14,4 @@ jobs:
 
       - name: Run a test step
         run: echo "Workflow executed successfully!"
+run: exit 1
