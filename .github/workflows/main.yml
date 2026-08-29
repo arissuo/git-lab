@@ -14,6 +14,5 @@ jobs:
 
       - name: Run a test step
         run: echo "Workflow executed successfully!"
-      - name: Break build
-        run: exit 1
+
 
